@@ -51,7 +51,8 @@ Use one of these:
 
 The refresh token must include:
 
-- `https://www.googleapis.com/auth/gmail.metadata` (or `gmail.readonly`)
+- `https://www.googleapis.com/auth/gmail.metadata` (preferred; least-privilege for this workflow)
+- `https://www.googleapis.com/auth/gmail.readonly` (fallback only when metadata scope is not available)
 - `https://www.googleapis.com/auth/spreadsheets.readonly`
 
 ## Example Local Run

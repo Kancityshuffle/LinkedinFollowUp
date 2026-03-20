@@ -291,7 +291,7 @@ async function googleGetJson(url, accessToken) {
     ) {
       throw new Error(
         'Google token is missing required scopes. Re-create GOOGLE_OAUTH_REFRESH_TOKEN with: ' +
-          'https://www.googleapis.com/auth/gmail.metadata (or gmail.readonly) and ' +
+          'https://www.googleapis.com/auth/gmail.metadata (preferred; use gmail.readonly only as fallback) and ' +
           'https://www.googleapis.com/auth/spreadsheets.readonly'
       );
     }
