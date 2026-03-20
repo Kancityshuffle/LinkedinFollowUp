@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Queue Builder"
+  short_description: "Generate and open daily LinkedIn comment queues from Gmail + Sheets"
+  default_prompt: "Use $linkedin-queue to build and open today's LinkedIn comment queue and report matched vs missing profiles."

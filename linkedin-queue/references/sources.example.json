@@ -1,0 +1,22 @@
+[
+  {
+    "sourceName": "Prospects - Main",
+    "spreadsheetId": "YOUR_SHEET_ID_1",
+    "tab": "Sheet1",
+    "range": "B:K",
+    "firstNameCol": "B",
+    "lastNameCol": "C",
+    "emailCol": "F",
+    "linkedinCol": "K"
+  },
+  {
+    "sourceName": "Prospects - Secondary",
+    "spreadsheetId": "YOUR_SHEET_ID_2",
+    "tab": "Leads",
+    "range": "D:I",
+    "firstNameCol": "D",
+    "lastNameCol": "E",
+    "emailCol": "G",
+    "linkedinCol": "I"
+  }
+]
